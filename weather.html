@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Monitoring | SmartSupply</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+<a class="brand" href="index.html">
+<span class="brand-mark">S</span>
+<span>SmartSupply<small>INTELLIGENT LOGISTICS PLATFORM</small></span>
+</a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+<nav id="mainNav">
+<a href="index.html">Dashboard</a>
+<a href="inventory.html">Inventory</a>
+<a href="location.html">GPS Tracking</a>
+<a class="active" href="weather.html">Weather</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<main class="container page-container">
+
+<div class="page-title">
+<p class="eyebrow">WEATHER INTELLIGENCE</p>
+<h1>Weather Monitoring</h1>
+<p class="muted">
+Monitor weather conditions for better delivery planning.
+</p>
+</div>
+
+<section class="panel weather-search">
+
+<label>
+City or Location
+<input id="weatherPlace" value="Coimbatore" placeholder="Enter a city">
+</label>
+
+<button class="btn primary" id="getWeather">
+Get Weather Report
+</button>
+
+<button class="btn secondary" id="weatherGPS">
+Use My GPS
+</button>
+
+</section>
+
+<section class="weather-result panel">
+
+<div class="weather-main">
+<span class="weather-big">🌤️</span>
+<div>
+<p class="eyebrow">CURRENT CONDITIONS</p>
+<h2 id="weatherTemp">-- °C</h2>
+<p id="weatherDescription" class="muted">
+Search for a location to load weather data.
+</p>
+</div>
+</div>
+
+<div class="weather-metrics">
+
+<div>
+<small>Humidity</small>
+<b id="humidity">--</b>
+</div>
+
+<div>
+<small>Wind Speed</small>
+<b id="wind">--</b>
+</div>
+
+<div>
+<small>Rain</small>
+<b id="rain">--</b>
+</div>
+
+</div>
+
+<p class="small muted" id="weatherUpdated">
+Weather data source: Open-Meteo
+</p>
+
+</section>
+
+<section class="content-grid two-col">
+
+<article class="panel">
+<p class="eyebrow">OFFICIAL WEATHER SOURCE</p>
+<h3>India Meteorological Department</h3>
+<p class="muted">
+Check official weather forecasts and warnings.
+</p>
+<a class="btn secondary"
+href="https://mausam.imd.gov.in/"
+target="_blank" rel="noopener">
+Visit IMD Website
+</a>
+</article>
+
+<article class="panel">
+<p class="eyebrow">LOGISTICS DECISION SUPPORT</p>
+<h3>Weather Risk Checklist</h3>
+<ul class="check-list">
+<li>Check heavy rain warnings before dispatch.</li>
+<li>Protect food and moisture-sensitive goods.</li>
+<li>Review routes during severe weather.</li>
+<li>Plan deliveries based on weather conditions.</li>
+</ul>
+</article>
+
+</section>
+
+<p class="footnote">
+Weather data is retrieved from Open-Meteo.
+The IMD website is linked for official weather information.
+Direct IMD API integration requires an approved data endpoint.
+</p>
+
+</main>
+
+<footer>
+© 2026 SmartSupply | Smart Supply Chain Management System
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
