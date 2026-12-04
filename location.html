@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GPS Tracking | SmartSupply</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+<header class="topbar">
+<a class="brand" href="index.html">
+<span class="brand-mark">S</span>
+<span>SmartSupply<small>INTELLIGENT LOGISTICS PLATFORM</small></span>
+</a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+<nav id="mainNav">
+<a href="index.html">Dashboard</a>
+<a href="inventory.html">Inventory</a>
+<a class="active" href="location.html">GPS Tracking</a>
+<a href="weather.html">Weather</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<main class="container page-container">
+
+<div class="page-title">
+<p class="eyebrow">LOGISTICS VISIBILITY</p>
+<h1>GPS & Location Tracking</h1>
+<p class="muted">Track your current location using GPS.</p>
+</div>
+
+<section class="panel location-toolbar">
+<div>
+<p class="eyebrow">DEVICE LOCATION</p>
+<h3 id="locationStatus">Location Not Detected</h3>
+<p class="muted small" id="coordinates">
+Click the button to request GPS permission.
+</p>
+</div>
+<button class="btn primary" id="locateMe">
+Detect My Location
+</button>
+</section>
+
+<div id="map" class="map-box"></div>
+
+<div class="content-grid two-col">
+
+<article class="panel">
+<p class="eyebrow">MAP LAYERS</p>
+<h3>Satellite Imagery</h3>
+<p class="muted">
+View satellite imagery of the selected location.
+</p>
+<button class="btn secondary" id="satelliteMode">
+Show Satellite Layer
+</button>
+</article>
+
+<article class="panel">
+<p class="eyebrow">GOOGLE MAPS</p>
+<h3>Google Satellite Map</h3>
+<p class="muted">
+Open the detected coordinates in Google Maps.
+</p>
+<a class="btn secondary disabled-link" id="googleMapsLink"
+href="#" target="_blank" rel="noopener">
+Open Google Maps
+</a>
+</article>
+
+</div>
+
+<p class="footnote">
+GPS requires browser location permission and HTTPS.
+This demo requests location only when the user presses the button.
+</p>
+
+</main>
+
+<footer>
+© 2026 SmartSupply | Smart Supply Chain Management System
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
