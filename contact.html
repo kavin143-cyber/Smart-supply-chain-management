@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | SmartSupply</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+<a class="brand" href="index.html">
+<span class="brand-mark">S</span>
+<span>SmartSupply<small>INTELLIGENT LOGISTICS PLATFORM</small></span>
+</a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+<nav id="mainNav">
+<a href="index.html">Dashboard</a>
+<a href="inventory.html">Inventory</a>
+<a href="location.html">GPS Tracking</a>
+<a href="weather.html">Weather</a>
+<a href="about.html">About</a>
+<a class="active" href="contact.html">Contact</a>
+</nav>
+</header>
+
+<main class="container page-container">
+
+<div class="page-title">
+<p class="eyebrow">GET IN TOUCH</p>
+<h1>Contact the Project Team</h1>
+<p class="muted">
+Share your feedback or questions about SmartSupply.
+</p>
+</div>
+
+<section class="panel contact-panel">
+
+<form id="contactForm" class="form-grid">
+
+<label>
+Your Name
+<input required id="contactName" placeholder="Enter your name">
+</label>
+
+<label>
+Email Address
+<input required type="email" id="contactEmail"
+placeholder="name@example.com">
+</label>
+
+<label class="span-two">
+Message
+<textarea required id="contactMessage" rows="5"
+placeholder="Write your message"></textarea>
+</label>
+
+<button class="btn primary" type="submit">
+Prepare Email Message
+</button>
+
+</form>
+
+<p class="small muted">
+This demonstration prepares an email draft.
+A backend service is required to store messages online.
+</p>
+
+</section>
+</main>
+
+<footer>
+© 2026 SmartSupply | Smart Supply Chain Management System
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
