@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartSupply | Supply Chain Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+<a class="brand" href="index.html">
+<span class="brand-mark">S</span>
+<span>SmartSupply<small>INTELLIGENT LOGISTICS PLATFORM</small></span>
+</a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+<nav id="mainNav">
+<a class="active" href="index.html">Dashboard</a>
+<a href="inventory.html">Inventory</a>
+<a href="location.html">GPS Tracking</a>
+<a href="weather.html">Weather</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<main class="container">
+
+<section class="hero">
+<div>
+<p class="eyebrow">SUPPLY CHAIN INTELLIGENCE</p>
+<h1>Manage smarter.<br><span>Deliver better.</span></h1>
+<p class="hero-copy">
+A unified platform to monitor inventory, track locations
+and make weather-aware supply chain decisions.
+</p>
+<div class="hero-actions">
+<a class="btn primary" href="inventory.html">Manage Inventory</a>
+<a class="btn secondary" href="location.html">Track Location</a>
+</div>
+</div>
+<div class="hero-art">
+<div class="orbit orbit-one"></div>
+<div class="orbit orbit-two"></div>
+<div class="hero-box">📦</div>
+<span class="float-tag tag-one">LIVE INVENTORY</span>
+<span class="float-tag tag-two">GPS ENABLED</span>
+</div>
+</section>
+
+<section class="section-heading">
+<div>
+<p class="eyebrow">OVERVIEW</p>
+<h2>Operations Dashboard</h2>
+</div>
+<span class="live-pill">● SYSTEM READY</span>
+</section>
+
+<section class="stats-grid">
+<article class="stat-card">
+<span class="stat-icon blue">▣</span>
+<p>Total Products</p>
+<strong id="totalProducts">0</strong>
+<small>Items in inventory</small>
+</article>
+
+<article class="stat-card">
+<span class="stat-icon violet">▤</span>
+<p>Total Units</p>
+<strong id="totalUnits">0</strong>
+<small>Available quantity</small>
+</article>
+
+<article class="stat-card">
+<span class="stat-icon amber">!</span>
+<p>Low Stock</p>
+<strong id="lowCount">0</strong>
+<small>Below minimum level</small>
+</article>
+
+<article class="stat-card">
+<span class="stat-icon red">⚠</span>
+<p>Critical Stock</p>
+<strong id="criticalCount">0</strong>
+<small>Immediate restocking</small>
+</article>
+</section>
+
+<section class="content-grid">
+<article class="panel">
+<div class="panel-heading">
+<div>
+<p class="eyebrow">INVENTORY HEALTH</p>
+<h3>Stock Status</h3>
+</div>
+<a href="inventory.html" class="text-link">View Inventory →</a>
+</div>
+<div id="stockSummary" class="stock-summary">
+<p class="muted">Add products to see stock status.</p>
+</div>
+</article>
+
+<article class="panel weather-panel">
+<p class="eyebrow">WEATHER INTELLIGENCE</p>
+<h3>Weather-Aware Logistics</h3>
+<p class="muted">
+Check local weather conditions before dispatching goods.
+</p>
+<a class="btn primary" href="weather.html">Check Weather Report</a>
+<div class="weather-symbol">☀️</div>
+</article>
+</section>
+
+<section class="panel quick-panel">
+<div>
+<p class="eyebrow">QUICK ACTIONS</p>
+<h3>What would you like to do?</h3>
+</div>
+<div class="quick-actions">
+<a href="inventory.html">＋ Add Inventory Item</a>
+<a href="location.html">◎ Get GPS Location</a>
+<a href="weather.html">☁ View Weather Report</a>
+</div>
+</section>
+
+<p class="footnote">
+Demo note: Inventory is saved in this browser.
+For shared multi-user access, connect a cloud database.
+</p>
+
+</main>
+
+<footer>
+© 2026 SmartSupply | Smart Supply Chain Management System
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
